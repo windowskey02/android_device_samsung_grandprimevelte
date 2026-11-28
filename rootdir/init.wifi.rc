@@ -4,8 +4,8 @@ on init
     chown system system /sys/class/rfkill/rfkill0/state
     chown system system /sys/class/rfkill/rfkill1/state
 
-    chmod 0660 /sys/devices/platform/sd8x-rfkill/pwr_ctrl
-    chown system system /sys/devices/platform/sd8x-rfkill/pwr_ctrl
+    chmod 0660 /sys/devices/platform/sd8x-rfkill.16/pwr_ctrl
+    chown system system /sys/devices/platform/sd8x-rfkill.16/pwr_ctrl
 
     # Marvell Builtin Parameters
     chown system system /sys/module/sd8777/parameters/mac_addr
